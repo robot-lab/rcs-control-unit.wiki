@@ -4,8 +4,8 @@ Compute unit is a module in robot control system for transfering command to robo
 ![](https://wmpics.pics/di-SPF3.png)
 
 This module was decomposed on some sub modules:
-1. RCAConnector - class for accepting and parsing commands from RCA, and sending data from sensors and robot.
-2. RobotConnector - class for sending controll commands to robot and receiving commands about their execution.
+1. [RCAConnector](https://github.com/robot-lab/rcs-control-unit/wiki/RCAConnector) - class for accepting and parsing commands from RCA, and sending data from sensors and robot.
+2. [RobotConnector](https://github.com/robot-lab/rcs-control-unit/wiki/RobotConnector) - class for sending controll commands to robot and receiving commands about their execution.
 3. [DataBase](https://github.com/robot-lab/rcs-control-unit/wiki/DataBase) - class for saving complicated commands.
 4. [Executor](https://github.com/robot-lab/rcs-control-unit/wiki/Executor) - class for processing commands. Has realisation of simple commands, and get decomposition of complicated commands from database.
 5. [MathModule](https://github.com/robot-lab/rcs-control-unit/wiki/MathModule) - class for solving forward and reverse mechnic task for current robot.
