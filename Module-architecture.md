@@ -1,4 +1,5 @@
 # Architecture of compute unit
+Compute unit is a module in robot control system for transfering command to robot driver and recieving information from sensors related to this robot. Also it can process commands which depends from data recieved from this sensors.
 
 ![](https://wmpics.pics/di-SPF3.png)
 
