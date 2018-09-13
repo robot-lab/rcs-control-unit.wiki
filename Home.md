@@ -4,4 +4,4 @@ You can read [class overwiev](https://github.com/robot-lab/rcs-control-unit/wiki
 
 Also you can learn about [supported sensors](https://github.com/robot-lab/rcs-control-unit/wiki/sensors).
 
-You can read about useages og this module [here](https://github.com/robot-lab/rcs-control-unit/wiki/User-stories)
+You can read about useages of this module [here](https://github.com/robot-lab/rcs-control-unit/wiki/User-stories)
