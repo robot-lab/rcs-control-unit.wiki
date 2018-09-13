@@ -10,13 +10,14 @@ This module was decomposed on some sub modules:
 4. [Executor](https://github.com/robot-lab/rcs-control-unit/wiki/Class-overview/#executor-source) - class for processing commands. Has realisation of simple commands, and get decomposition of complicated commands from database.
 5. [MathModule](https://github.com/robot-lab/rcs-control-unit/wiki/Class-overview/#mathmodule-source) - class for solving forward and reverse mechnic task for current robot.
 6. [Sensor adapter](https://github.com/robot-lab/rcs-control-unit/wiki/Class-overview/#sensoradapter-source) - submodule for creating and controlling process of sensors for current robot.
+7. [MultithreadingWorker](https://github.com/robot-lab/rcs-control-unit/wiki/Class-overview/#multithreadingworker-source) - submodule for execute lyambda in anouther qtthread.
 
 ---
-## RCAConnector [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/)]
+## RCAConnector [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/RCAConnector)]
 Class not included in current version.
 
 ---
-## RobotConnector [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/)]
+## RobotConnector [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/RobotConnector)]
 Class not included in current version.
 
 ---
@@ -43,5 +44,9 @@ Now supported next commands:
 Class not included in current version.
 
 ---
-## SensorAdapter [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/)]
+## SensorAdapter [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/SensorAdapter)]
+Class not included in current version.
+
+---
+## MultithreadingWorker [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/MultiThreadingWorker)]
 Class not included in current version.
