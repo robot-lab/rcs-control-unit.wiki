@@ -49,4 +49,4 @@ Class not included in current version.
 
 ---
 ## MultithreadingWorker [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/MultiThreadingWorker)]
-Class not included in current version.
+Simple class with one slot 'slotToDoSomething(const std::function<void()>& func)' which execute lyambda in his QtThread.
