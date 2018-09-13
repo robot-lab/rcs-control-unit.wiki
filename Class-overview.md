@@ -9,7 +9,11 @@ This module was decomposed on some sub modules:
 3. [DataBase](https://github.com/robot-lab/rcs-control-unit/wiki/Class-overview/#database-source) - class for saving complicated commands.
 4. [Executor](https://github.com/robot-lab/rcs-control-unit/wiki/Class-overview/#executor-source) - class for processing commands. Has realisation of simple commands, and get decomposition of complicated commands from database.
 5. [MathModule](https://github.com/robot-lab/rcs-control-unit/wiki/MathModule) - class for solving forward and reverse mechnic task for current robot.
-6. [Sensor adapter](https://github.com/robot-lab/rcs-control-unit/wiki/SensorAdapter) - submodule for creating and controlling process of sensors for current robot.
+6. [Sensor adapter](https://github.com/robot-lab/rcs-control-unit/wiki/Class-overview/#sensoradpter-source) - submodule for creating and controlling process of sensors for current robot.
+
+---
+## DataBase [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/)]
+Class not included in current version.
 
 ----
 ## Executor [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/Executor)]
@@ -27,5 +31,5 @@ Now supported next commands:
 | e | command for shutting down system |
 
 ---
-## DataBase [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/)]
+## SensorAdapter [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/)]
 Class not included in current version.
