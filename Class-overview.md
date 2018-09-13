@@ -14,15 +14,21 @@ This module was decomposed on some sub modules:
 
 ---
 ## RCAConnector [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/RCAConnector)]
-Class not included in current version.
+Class for connecting to RCA server and processing comunication with it. 
+
+Need to set port and ip adress of RCA server in contructor.
 
 ---
 ## RobotConnector [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/RobotConnector)]
-Class not included in current version.
+Class for connecting to robot's server and processing comunication with it. 
+
+Need to set port and ip adress of robot server in contructor.
+
+[Here](https://docs.google.com/document/d/1X8ovHE3-GQ8ukjAwEPfAjeU3v3Jixgf-3XP_BiTwzL4/edit) is description of communiction protocol.
 
 ---
 ## DataBase [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/)]
-Class not included in current version.
+**Class not included in current version.**
 
 ----
 ## Executor [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/Executor)]
@@ -31,21 +37,40 @@ Class for processing commands.
 
 Command aply with metod: `slotToApplyCommand(const QString &id, QVector<double> params)`. Where `id` is name of command, and `params` - parametrs for this command.
 
-Now supported next commands:  
+Now supported next commands: 
+
+**bold lines** - means commands in develop
 
 | command name | parametrs description |
 |:---:|:---|
 | m | command to move robot - postion in generalised cordinate system |
 | a | command to send to RCA(data recieved from robot) |
 | e | command for shutting down system |
+| **s** | **command for accepting new data from sensor** |
+| **f** | **command to send current robot position to sensor** |
 
 ---
 ## MathModule [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/)]
-Class not included in current version.
+_Class not included in current version._  
+This class is part of CVS now.
 
 ---
 ## SensorAdapter [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/SensorAdapter)]
-Class not included in current version.
+_Classes in develop_
+ 
+### SensorAdapter
+
+Class for work with sensors. Has vector of `SensorConller` and manages signals between Executor and sensor controllers.
+
+Constructor needs vector with tuples of parametrs for sensor controllers.
+
+### SensorController
+
+Class for managing sensor's process(launching, terminating, comunicating).
+
+In constructor should set sensor's program name, size of read block and id of sensor. Also may be set working directory and size of write block.
+
+This class logs program activities(launching, crashing) and errors from stderr, reads data from stdout and write data to stdin.
 
 ---
 ## MultithreadingWorker [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/MultiThreadingWorker)]
