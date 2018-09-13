@@ -7,6 +7,21 @@ This module was decomposed on some sub modules:
 1. [RCAConnector](https://github.com/robot-lab/rcs-control-unit/wiki/RCAConnector) - class for accepting and parsing commands from RCA, and sending data from sensors and robot.
 2. [RobotConnector](https://github.com/robot-lab/rcs-control-unit/wiki/RobotConnector) - class for sending controll commands to robot and receiving commands about their execution.
 3. [DataBase](https://github.com/robot-lab/rcs-control-unit/wiki/DataBase) - class for saving complicated commands.
-4. [Executor](https://github.com/robot-lab/rcs-control-unit/wiki/Executor) - class for processing commands. Has realisation of simple commands, and get decomposition of complicated commands from database.
+4. [Executor](https://github.com/robot-lab/rcs-control-unit/wiki/Module-architecture/#Executor) - class for processing commands. Has realisation of simple commands, and get decomposition of complicated commands from database.
 5. [MathModule](https://github.com/robot-lab/rcs-control-unit/wiki/MathModule) - class for solving forward and reverse mechnic task for current robot.
 6. [Sensor adapter](https://github.com/robot-lab/rcs-control-unit/wiki/SensorAdapter) - submodule for creating and controlling process of sensors for current robot.
+
+----
+## [Executor](https://github.com/robot-lab/rcs-control-unit/tree/master/Executor)
+
+Class for processing commands.
+
+Command aply with metod: `slotToApplyCommand(const QString &id, QVector<double> params)`. Where `id` is name of command, and `params` - parametrs for this command.
+
+Now supported next commands:  
+
+| command name | parametrs description |
+|:---:|:---|
+| m | command to move robot - postion in generalised cordinate system |
+| a | command to send to RCA(data recieved from robot) |
+| e | command for shutting down system |
