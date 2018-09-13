@@ -8,7 +8,7 @@ This module was decomposed on some sub modules:
 2. [RobotConnector](https://github.com/robot-lab/rcs-control-unit/wiki/RobotConnector) - class for sending controll commands to robot and receiving commands about their execution.
 3. [DataBase](https://github.com/robot-lab/rcs-control-unit/wiki/Class-overview/#database-source) - class for saving complicated commands.
 4. [Executor](https://github.com/robot-lab/rcs-control-unit/wiki/Class-overview/#executor-source) - class for processing commands. Has realisation of simple commands, and get decomposition of complicated commands from database.
-5. [MathModule](https://github.com/robot-lab/rcs-control-unit/wiki/MathModule) - class for solving forward and reverse mechnic task for current robot.
+5. [MathModule](https://github.com/robot-lab/rcs-control-unit/wiki/Class-overview/#mathmodule-source) - class for solving forward and reverse mechnic task for current robot.
 6. [Sensor adapter](https://github.com/robot-lab/rcs-control-unit/wiki/Class-overview/#sensoradapter-source) - submodule for creating and controlling process of sensors for current robot.
 
 ---
@@ -29,6 +29,10 @@ Now supported next commands:
 | m | command to move robot - postion in generalised cordinate system |
 | a | command to send to RCA(data recieved from robot) |
 | e | command for shutting down system |
+
+---
+## MathModule [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/)]
+Class not included in current version.
 
 ---
 ## SensorAdapter [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/)]
