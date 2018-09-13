@@ -1,1 +1,0 @@
-Сlass is not included in the current version.
