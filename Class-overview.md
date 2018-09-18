@@ -22,7 +22,9 @@ Class for connecting to robot's server and processing comunication with it.
 
 Need to set port and ip adress of robot server in contructor.
 
-[Here](https://docs.google.com/document/d/1X8ovHE3-GQ8ukjAwEPfAjeU3v3Jixgf-3XP_BiTwzL4/edit) is description of communiction protocol.
+[Here](https://docs.google.com/document/d/1X8ovHE3-GQ8ukjAwEPfAjeU3v3Jixgf-3XP_BiTwzL4/edit) is description of communiction protocol with manipulators.
+
+[Here](https://github.com/OlegMoiseev/Telezshka/wiki/Communication-protocol) is description of communiction protocol with cart.
 
 ---
 ## DataBase [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/)]
