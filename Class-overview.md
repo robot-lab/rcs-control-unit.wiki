@@ -75,7 +75,9 @@ _Classes in develop_
 
 Class for work with sensors. Has vector of `SensorConller` and manages signals between Executor and sensor controllers.
 
-For usage constructor needs vector with tuples of parametrs for sensor controllers.
+For usage constructor needs vector with tuples of parametrs for sensor controllers. For example: 
+
+`sensorAdapter({ {"SensorAdapter/tmp/echo.exe",6, -1, "SensorAdapter"} })`
 
 ### SensorController
 
