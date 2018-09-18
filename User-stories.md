@@ -1,5 +1,5 @@
 # Usages of this module.
-Compute unit needs robot server(IP adress and port) for sending controll commands and RCA server(IP adress and port) for recieving controll commands.
+Compute unit needs robot server(IP adress and port) for sending controll commands and RCA server(IP adress and port) for recieving controll commands. These servers must run when compute unit starts.
 
 This module can process several commands:
 1. Simple command - would be transfered to robot driver.
