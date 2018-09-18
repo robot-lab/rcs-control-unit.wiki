@@ -14,13 +14,23 @@ This module was decomposed on some sub modules:
 ## RCAConnector [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/RCAConnector)]
 Class for connecting to RCA server and processing comunication with it. 
 
-Need to set port and ip adress of RCA server in contructor.
+For use needs to set port and ip adress of RCA server in contructor:   
+`RCAConnector rcaConnector("localhost", 9099);`
+
+When gets new data emit signal `void signalNextCommand(QString, QVector<double>);`.
+
+For sending data use slot `void slotWriteToServer(QVector<double>);`
 
 ---
 ## RobotConnector [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/RobotConnector)]
 Class for connecting to robot's server and processing comunication with it. 
 
-Need to set port and ip adress of robot server in contructor.
+For use needs to set port and ip adress of RCA server in contructor:   
+`RobotConnector robotConnector("localhost", 59002);`
+
+When gets new data emit signal `void signalNextCommand(QString, QVector<double>);`.
+
+For sending data use slot `void slotWriteToServer(QVector<double>);`
 
 [Here](https://docs.google.com/document/d/1X8ovHE3-GQ8ukjAwEPfAjeU3v3Jixgf-3XP_BiTwzL4/edit) is description of communiction protocol with manipulators.
 
@@ -34,6 +44,9 @@ Need to set port and ip adress of robot server in contructor.
 ## Executor [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/Executor)]
 
 Class for processing commands.
+
+For using needs to get instances of RobotConnector and RCAConnetor:  
+`Executor executor(rcaConnector,robotConnector);`
 
 Command aply with metod: `slotToApplyCommand(const QString &id, QVector<double> params)`. Where `id` is name of command, and `params` - parametrs for this command.
 
@@ -62,16 +75,18 @@ _Classes in develop_
 
 Class for work with sensors. Has vector of `SensorConller` and manages signals between Executor and sensor controllers.
 
-Constructor needs vector with tuples of parametrs for sensor controllers.
+For usage constructor needs vector with tuples of parametrs for sensor controllers.
 
 ### SensorController
 
 Class for managing sensor's process(launching, terminating, comunicating).
 
-In constructor should set sensor's program name, size of read block and id of sensor. Also may be set working directory and size of write block.
+For usage in constructor should set sensor's program name, size of read block and id of sensor. Also may be set working directory and size of write block.
 
 This class logs program activities(launching, crashing) and errors from stderr, reads data from stdout and write data to stdin.
 
 ---
 ## MultithreadingWorker [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/MultiThreadingWorker)]
+**Removed in develop**
+
 Simple class with one slot `slotToDoSomething(const std::function<void()>& func)` which execute lyambda in his QtThread.
