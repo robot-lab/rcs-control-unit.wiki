@@ -54,18 +54,27 @@ Now supported next commands:
 
 **bold lines** - means commands in develop
 
-| command name | parametrs description |
-|:---:|:---|
-| m | command to move robot - postion in generalised cordinate system |
-| a | command to send to RCA(data recieved from robot) |
-| e | command for shutting down system |
-| **s** | **command for accepting new data from sensor** |
-| **f** | **command to send current robot position to sensor** |
+***In development command description changed to enum ExectorCommand***
+
+| command name | (**In development**) enum member |  parametrs description |
+|:---:|:---:|:---|
+| m | **SEND_TO_ROBOT** | command to move robot - postion in generalised cordinate system |
+| a | **SEND_TO_RCA** | command to send to RCA(data recieved from robot) |
+| e | **SHUT_DOWN** | command for shutting down system |
+| **s** | **RECV_FROM_SENSOR** | **command for accepting new data from sensor** |
+| **f** | **SEND_TO_SENSOR** | **command to send current robot position to sensor** |
 
 ---
 ## MathModule [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/)]
-_Class not included in current version._  
-This class is part of CVS now.
+**Class in development.**  
+All mathematic is part of CVS now.
+
+Provides three function for transforming command params:
+1. `QVector<double> sendToRCATransformation(QVector<double> params)` - use in processing "SEND_TO_RCA" command
+2. `QVector<double> sendToRobotTransformation(QVector<double> params)` - use in processing "SEND_TO_ROBOT" command
+3. `QVector<double> sendToSensorTransformation(QVector<double> params)` - use in processing "SEND_TO_SENSOR" command
+
+This function get current params for command and returns changed params, which would be used later. 
 
 ---
 ## SensorAdapter [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/SensorAdapter)]
