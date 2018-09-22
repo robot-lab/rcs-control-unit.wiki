@@ -7,3 +7,25 @@ You can read [class overwiev](https://github.com/robot-lab/rcs-control-unit/wiki
 Also you can learn about [supported sensors](https://github.com/robot-lab/rcs-control-unit/wiki/sensors).
 
 You can read about useages of this module [here](https://github.com/robot-lab/rcs-control-unit/wiki/User-stories)
+
+---
+***In develop***  
+**For using**
+
+You can configurate this module using cinfig. Config description is below:
+
+'#' - is comment to the end of line.
+
+Parametrs for RCA connector: IPadress port  
+`localhost 9099`  
+Parametrs for robot connector: IPadress port  
+`localhost 59002`  
+number of sensors  
+`1`  
+path to sensor program  
+`SensorAdapter/echoSensor/echoSensor.exe`  
+path to folder for sensor program  
+`SensorAdapter`  
+intput block and output block  
+`6 -1`  
+...
