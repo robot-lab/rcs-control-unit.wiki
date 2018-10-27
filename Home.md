@@ -8,6 +8,7 @@ Also you can learn about [supported sensors](https://github.com/robot-lab/rcs-co
 
 You can read about useages of this module [here](https://github.com/robot-lab/rcs-control-unit/wiki/User-stories)
 
+![](https://pp.userapi.com/c850216/v850216677/5589f/rwOMLcKWN8w.jpg)
 ---
 ***In develop***  
 **For using**
