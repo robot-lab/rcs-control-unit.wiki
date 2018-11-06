@@ -10,7 +10,7 @@ This module was decomposed on some sub modules:
 6. [Sensor adapter](https://github.com/robot-lab/rcs-control-unit/wiki/Class-overview/#sensoradapter-source) - submodule for creating and controlling process of sensors for current robot.
 
 ---
-## RCAConnector [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/RCAConnector)]
+## RCAConnector [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/src/RCAConnector)]
 Class for connecting to RCA server and processing comunication with it. 
 
 For use needs to set port and ip adress of RCA server in contructor:   
@@ -21,7 +21,7 @@ When gets new data emit signal `void signalNextCommand(QString, QVector<double>)
 For sending data use slot `void slotWriteToServer(QVector<double>);`
 
 ---
-## RobotConnector [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/RobotConnector)]
+## RobotConnector [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/src/RobotConnector)]
 Class for connecting to robot's server and processing comunication with it. 
 
 For use needs to set port and ip adress of RCA server in contructor:   
@@ -40,7 +40,7 @@ For sending data use slot `void slotWriteToServer(QVector<double>);`
 **Class not included in current version.**
 
 ----
-## Executor [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/Executor)]
+## Executor [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/src/Executor)]
 
 Class for processing commands.
 
@@ -62,7 +62,7 @@ Now supported next commands:
 | f | SEND_TO_SENSOR | command to send current robot position to sensor |
 
 ---
-## MathModule [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/)]
+## MathModule [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/src/MathClass/)]
 
 Provides four functions for transforming command params:
 1. `QVector<double> sendToRCATransformation(QVector<double> params)` - use in processing "SEND_TO_RCA" command
@@ -73,7 +73,7 @@ Provides four functions for transforming command params:
 This function get current params for command and returns changed params, which would be used later. 
 
 ---
-## SensorAdapter [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/SensorAdapter)]
+## SensorAdapter [[source](https://github.com/robot-lab/rcs-control-unit/tree/master/src/SensorAdapter)]
  
 ### SensorAdapter
 
